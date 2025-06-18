@@ -34,7 +34,7 @@ export async function initOtel({
   enabled = true,
   serviceName,
   serviceVersion = '1.0.0',
-  environment = process.env.NODE_ENV || 'production',
+  environment = 'local',
   endpoint,
   developerMode = false,
   instrumentations
