@@ -1,6 +1,7 @@
-# @zzazz/nestjs-otel
+<h1 align="center"><code>@zzazz/otel</code></h1>
+<p align="center"><strong>OpenTelemetry tracing SDK for NestJS microservices</strong></p>
 
-> 🚀 OpenTelemetry tracing SDK for NestJS microservices.
+----
 
 This module provides an opinionated, plug-and-play wrapper around the OpenTelemetry Node SDK, specifically tailored for NestJS applications. It comes pre-configured with useful instrumentations like HTTP, Express, NestJS, TypeORM, and PostgreSQL.
 
@@ -10,17 +11,20 @@ This module provides an opinionated, plug-and-play wrapper around the OpenTeleme
 npm install @zzazz/otel
 ```
 
-Or with yarn:
+Or with `yarn`:
 
 ```bash
 yarn add @zzazz/otel
 ```
 
----
+Or with `pnpm`:
+```bash
+pnpm add @zzazz/otel
+```
 
 ## ⚡ Quick Start
 
-### 1. Import and initialize `initOtel` early in your app (before anything else)
+Import and initialize `initOtel` early in your app (before anything else)
 
 ```ts
 // src/main.ts
