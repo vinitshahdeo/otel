@@ -1,5 +1,7 @@
 <h1 align="center"><code>@zzazz/otel</code></h1>
-<p align="center"><strong>OpenTelemetry tracing SDK for NestJS microservices</strong></p>
+<p align="center"><strong>OpenTelemetry tracing SDK for NestJS microservices</strong><br/><img alt="NPM Version" src="https://img.shields.io/npm/v/%40zzazz%2Fotel?logo=npm"> <img alt="NPM Last Update" src="https://img.shields.io/npm/last-update/%40zzazz%2Fotel?logo=npm">
+
+</p>
 
 ----
 
