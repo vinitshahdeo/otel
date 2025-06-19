@@ -2,7 +2,7 @@
   "name": "@zzazz/otel",
   "version": "1.0.0",
   "description": "OpenTelemetry SDK for NestJS/Node.js applications",
-  "main": "src/index.js",
+  "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
